@@ -213,7 +213,7 @@ or the session ends. Each event holds:
 
 It never holds your prompts, the skill's arguments, file contents or paths. Skills that did not
 come from Slancha are not reported. When the API is out of reach the events wait in the file;
-events older than 30 days are dropped. `/slancha:status` shows how many are waiting and how the
+events older than about 29 days are dropped. `/slancha:status` shows how many are waiting and how the
 last upload went.
 
 ## Configuration
